@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "setup", "type": "shell", "command": "make setup", "problemMatcher": [] },
+    { "label": "download", "type": "shell", "command": "make download", "problemMatcher": [] },
+    { "label": "build", "type": "shell", "command": "make build", "problemMatcher": [] },
+    { "label": "eda", "type": "shell", "command": "make eda", "problemMatcher": [] },
+    {
+      "label": "test",
+      "type": "shell",
+      "command": "make test",
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    },
+    { "label": "lint", "type": "shell", "command": "make lint", "problemMatcher": [] }
+  ]
+}
