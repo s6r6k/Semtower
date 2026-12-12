@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+wandb/
+*.egg-info/
+.DS_Store
+
+# data and artifacts (large, reproducible)
+data/raw/
+data/processed/
+checkpoints/
+*.pt
+*.faiss

@@ -1,0 +1,12 @@
+dataset:
+  hf_repo: McAuley-Lab/Amazon-Reviews-2023
+  category: Beauty_and_Personal_Care
+  review_file: raw/review_categories/Beauty_and_Personal_Care.jsonl
+  meta_file: raw/meta_categories/meta_Beauty_and_Personal_Care.jsonl
+  min_count: 5          # k-core threshold for users and items
+  item_key: parent_asin # reviews and meta are joined on this
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  reports_dir: reports
